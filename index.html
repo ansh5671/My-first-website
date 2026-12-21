@@ -1,0 +1,111 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <meta name="viewport"
+    content="width=device-width,initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body{
+        background: linear-gradient(to right, lightblue,lavender);
+        color:darkblue;
+      }
+      h1 {
+        font-size: 40px;
+        text-align: center;
+        color: purple;
+        font-family: Arial;
+      }
+      p {
+    font-size: 20px;
+  }
+  button {
+    background-color: rgb(93, 93, 102);
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+  }
+  
+  button:hover{
+    background-color: darkblue;
+  }
+  h2 {
+     color: darkgreen;
+     font-size: 30px;
+     border-bottom: 2px solid darkgreen;
+     padding-bottom: 5px;
+     li {
+       color: darkblue;
+       font-size: 18px;
+       padding: 5px;
+     }
+  }
+  body {
+    padding: 20px;
+  }
+   p {
+    background-color: white;
+    padding: 10px;
+    border-radius: 8px;
+   }
+    footer {
+      text-align: centre;
+      background-color: darkblue;
+      color: white;
+      padding: 10px;
+      margin-top: 20px;
+      background-color: darkblue;
+    }
+    footer p {
+     background: transparent;
+     color: white;
+    }
+    @media (max-width: 600px) {
+      body {
+        padding: 10px;
+      }
+      h1 {
+        font-size: 30px;
+      }
+    }
+    </style>
+ </head>
+ <body>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+   <h1 id="home">My First Website</h1>
+    <p>My name is Ansh</p>
+   <h2 id="about">About Me</h2>
+    <p>I am learning Web Development</p>
+    <img src="./myphoto.jnp.png" alt="Myphoto"Width="200">
+    <p>Photo test</p>
+
+    <a href="https://www.gooogle.com">open google</a>
+  <button
+   onclick="document.getElementById('message').style.color='red'">Click Me</button>
+    <h3>MY SKILLS</h3>
+    <ul>
+      <li>C programming</li>
+      <li>HTML</li>
+      <li>web development</li>
+    </ul>
+    <p id="message"> TEST MESSAGE</p>
+    <h2 id="projects">My Projects</h2>
+    <a href="https://github.com">Visit GitHub</a>
+    <p>I am learning C Programming and Web Development.</p>
+    <h2 id="contact">Contact Me</h2>
+    <p>Email:yourname@example.com</p>
+    <footer>
+      <p>c 2026 Ansh| My First Website</p>
+    </footer>
+ </body>
+ </html>
+
